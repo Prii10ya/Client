@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<htmllang="en">
+<head>
+<meta charset="UTF-8">
+<title>NJClient-Side Form Validation</title>
+<linkrel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<divclass="container">
+<h1>Registration Form</h1>
+<form id="registerForm" novalidate>
+<div class="form-group">
+ 
+<label for="username">Username</label>
+<inputtype="text" id="username" placeholder="Enter username">
+<small class="error"></small>
+</div>
+
+
+<div class="form-group">
+<label for="email">Email</label>
+<inputtype="email" id="email" placeholder="Enter email">
+<small class="error"></small>
+</div>
+
+
+<div class="form-group">
+<labelfor="password">Password</label>
+<input type="password" id="password" placeholder="Enter password">
+<small class="error"></small>
+</div>
+
+
+<div class="form-group">
+ 
+<labelfor="confirmPassword">Confirm Password</label>
+<input type="password" id="confirmPassword" placeholder="Confirm password">
+<small class="error"></small>
+</div>
+
+
+<button type="submit">Register</button>
+</form>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
